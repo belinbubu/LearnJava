@@ -1,6 +1,7 @@
 package simonplatform;
 import utility.Colors;
 import utility.Input;
+import utility.Messages;
 import utility.WritingTools;
 import java.util.HashMap;
 
@@ -18,7 +19,7 @@ public class PersonKnower {
     }
     public static void personKnower() {
         WritingTools.title("riconoscitore di persone.", "Scrivi un nome:");
-        System.out.println(Colors.YELLOW + "(per fermare scrivi 'stop')" + Colors.RESET);
+        System.out.println(Messages.STOPMESSAGE);
         while (true) {
             String name = Input.SCANNER.next().toLowerCase();
             if (name.equals("stop")) {break;}  //sistema di break
@@ -27,7 +28,7 @@ public class PersonKnower {
             else {System.out.print("I don't know this person.");}
 
             System.out.print(Colors.RED + " Avanti un altro: " + Colors.RESET);
-            System.out.println(Colors.YELLOW + "\n(per fermare scrivi 'stop')" + Colors.RESET);  //interfaccia ripetitiva
+            System.out.println(Messages.STOPMESSAGE);  //interfaccia ripetitiva
         }
     }
 }

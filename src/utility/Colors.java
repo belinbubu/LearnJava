@@ -1,8 +1,7 @@
 package utility;
 
 public class Colors {
-    private Colors() {// Private constructor to prevent instantiation
-        }
+    private Colors() {}  // Private constructor to prevent instantiation
     public static final String BLACK = "\u001B[30m";
     public static final String RED = "\u001B[31m";
     public static final String ORANGE = "\u001B[38;5;208m";

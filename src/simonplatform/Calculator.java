@@ -1,14 +1,11 @@
 package simonplatform;
-import utility.Colors;
-import utility.Input;
-import utility.MathTools;
-import utility.WritingTools;
+import utility.*;
 
 public class Calculator {
     public static void calculator() {
         WritingTools.title("calcolatrice. ", "Digita un'operazione.");
         while (true) {
-            System.out.print("Primo numero " + Colors.YELLOW + "(to stop write 'stop')" + Colors.RESET + ": ");  //interfaccia ripetitiva
+            System.out.print(Messages.STOPMESSAGE + "\nPrimo numero:");  //interfaccia ripetitiva
             String input = Input.SCANNER.next();
             if(input.equals("stop")){break;}
             double inputA = Double.parseDouble(input);

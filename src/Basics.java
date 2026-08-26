@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class basics {
+public class Basics {
     private static void datatypes() {
         //PRIMITIVE
         boolean TrueOrFalse = true;
