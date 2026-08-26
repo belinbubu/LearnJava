@@ -27,8 +27,8 @@ public class PersonKnower {
             if (people.containsKey(name)) {System.out.print(people.get(name));}
             else {System.out.print("I don't know this person.");}
 
-            System.out.print(Colors.RED + " Avanti un altro: " + Colors.RESET);
             System.out.println(Messages.STOPMESSAGE);  //interfaccia ripetitiva
+            System.out.print(Colors.RED + " Avanti un altro: " + Colors.RESET);
         }
     }
 }
