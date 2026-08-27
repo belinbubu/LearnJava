@@ -1,4 +1,4 @@
-package ooptests.oop;
+package tests.ooptests.firstoop;
 
 import java.util.Arrays;
 

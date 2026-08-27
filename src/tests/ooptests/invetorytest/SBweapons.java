@@ -1,4 +1,4 @@
-package ooptests.invetorytest;
+package tests.ooptests.invetorytest;
 
 public class SBweapons extends SPitem {
     private int damage;

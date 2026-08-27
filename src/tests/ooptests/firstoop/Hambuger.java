@@ -1,4 +1,4 @@
-package ooptests.oop;
+package tests.ooptests.firstoop;
 
 public class Hambuger {
     String name;

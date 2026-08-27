@@ -1,4 +1,4 @@
-package ooptests.invetorytest;
+package tests.ooptests.invetorytest;
 import java.util.ArrayList;
 
 public class Inventory {

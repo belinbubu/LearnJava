@@ -1,4 +1,4 @@
-package varioustests;
+package tests.varioustests;
 
 public class IfElseTests {
     private static void ifElse() {

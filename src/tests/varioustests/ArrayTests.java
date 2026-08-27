@@ -1,4 +1,4 @@
-package varioustests;
+package tests.varioustests;
 
 public class ArrayTests {
     private static void arrayFor() {

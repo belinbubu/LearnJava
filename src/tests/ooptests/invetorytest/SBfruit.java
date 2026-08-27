@@ -1,4 +1,4 @@
-package ooptests.invetorytest;
+package tests.ooptests.invetorytest;
 
 public class SBfruit extends SPitem {
     private String specie;

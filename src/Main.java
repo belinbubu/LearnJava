@@ -1,5 +1,4 @@
-import ooptests.invetorytest.InventoryInizializator;
-import ooptests.oop.ObjectsMain;
+import tests.ooptests.polymorphisms.PolymorphismMain;
 import utility.Colors;
 
 public class Main {
@@ -9,12 +8,28 @@ public class Main {
         // Aggiungi qui i tuoi test
 
 
+
+
+        System.out.println(Colors.PURPLE + "Test completati con successo!" + Colors.RESET);
+
+
+        /*
+        PolymorphismMain.inizializer();
+
+        InterfacesMain.inizializer();
+
+        CopiareOggetti.inizializer();
+
+        Encapsulation.inizializer();
+
+        ModifDiAccessoMain.inizializer();
+
+        AbstractMain.inizializator();
+
         ObjectsMain.objectsActivator();
 
         InventoryInizializator.inizializator();
 
-
-
-        System.out.println(Colors.PURPLE + "Test completati con successo!" + Colors.RESET);
+        */
     }
 }
