@@ -1,7 +1,7 @@
-package invetorytest;
+package ooptests.invetorytest;
 
 public class InventoryInizializator {
-    public static void inventoryInizializator() {
+    public static void inizializator() {
         Inventory inventory = new Inventory(); //stai creando un oggetto Inventory chiamato inventory, con il valore di un nuovo oggetto Inventory.
                                                 // Questo oggetto inventory può essere utilizzato per accedere ai metodi e alle proprietà della classe Inventory.
 
@@ -20,5 +20,4 @@ public class InventoryInizializator {
 
         inventory.displayInventory(); //stai chiamando il metodo displayInventory sull'oggetto inventory, che stamperà a schermo gli oggetti presenti nell'inventario.
     }
-
 }

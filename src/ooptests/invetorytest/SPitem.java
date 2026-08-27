@@ -1,4 +1,4 @@
-package invetorytest;
+package ooptests.invetorytest;
 
 public class SPitem {
     private String name;  //declaring the variable name as a string

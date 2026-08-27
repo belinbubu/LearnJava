@@ -1,15 +1,20 @@
-import invetorytest.Inventory;
-import invetorytest.InventoryInizializator;
-import simonplatform.ThePlatform;
+import ooptests.invetorytest.InventoryInizializator;
+import ooptests.oop.ObjectsMain;
+import utility.Colors;
 
 public class Main {
     public static void main(String[] args) {
 
-        InventoryInizializator.inventoryInizializator();
+        System.out.println(Colors.PURPLE + "Eseguendo i test..." + Colors.RESET);
+        // Aggiungi qui i tuoi test
 
 
-        //Testing.tests();
+        ObjectsMain.objectsActivator();
 
-        //ThePlatform.platform();
+        InventoryInizializator.inizializator();
+
+
+
+        System.out.println(Colors.PURPLE + "Test completati con successo!" + Colors.RESET);
     }
 }

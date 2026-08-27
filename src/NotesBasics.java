@@ -4,61 +4,36 @@ public class NotesBasics {
         This class is a collection of notes about the basics of Java programming.
         It contains information about datatypes, methods, statements, and operators.
 
-    datatypes() {
-                PRIMITIVE
-        boolean TrueOrFalse = true;
-          boolean moreThan1000 = (numbers > 1000);  //this will contain "false" if numbers < 1000, and "true" if numbers > 1000
-        byte numberOrCharacter = 12;
-            short smallNumbers = 253;
-            int numbers = 23641;
-            long longNumbers = 574_520_475_902_475L;  //very important the "L" or "l" at the end
-        double decimal15digits = 0.590257087;
-            float decimal6digits = 0.746F;  //very important the "F" or "f" at the end
-        char letters = 'f' 'd' 'G' '3' '?'
-                REFERENCES
-        Boolean true = true;
-        Integer number = 12;
-        Double decimal = 0.746;
-        Character letter = 'f';
-        String sentence = "sentence";
-        Scanner scanner = new Scanner(System.in);
-                CONVENCTIONS
-        int agePerson = 34; //variabile
-        int EARTH_WEIGHT = 100000; //constants
+    inheritance {
+        public class classChild extends classParent = la classChild eredita methods e attributes della classParent
+        super() = chiama il costruttore della classParent, dovendogli reindicare i parametri necessitati
+
+            ABSTRACT CLASSES
+
     }
 
-    arrays() {
-            SEMPLICI
-        int[] numbers = new int[5];  //creazione di un array di 5 numeri, VUOTO   //dimensione precisata
-        numbers[0] = 1;  //assegnazione di un valore all'array con posizione 0
-        int[] numbers2 = {1, 2, 3, 4, 5};  //array di 5 numeri (precisata), CON CONTENUTO già precisato
-            2D
-        String[][] classe = new String[3][5];  //creazione di un array 2D 3x5, VUOTO
-        classe[0][3] = "Simone";  //assegnazione di un valore all'array con posizione 0,3
-        String[][] classe2 = {
-            {"Simone", "Giorgia", "Ombretta"},
-            {"Andrea", "Nicola", "Luca"}
-        };  //array 2D 2x3, CON CONTENUTO già precisato
-            ARRAY LIST
-        ArrayList<String> names = new ArrayList<String>();  //creazione di un ArrayList, VUOTO
-        names.add("Simone");  //aggiunta di un valore all'ArrayList
-        ArrayList<String> names2 = new ArrayList<String>(Arrays.asList("Simone", "Giorgia", "Ombretta"));  //creazione di un ArrayList, CON CONTENUTO già precisato
+
+    methods&attributes() {
+
+        { public = accessibile da ovunque
+          private = accessibile solo all'interno della classe }
+        { "niente static" ("vuoto") = METHODS: il method può essere chiamato solo su un oggetto della classe stessa
+                                      ATTRIBUTES: valore "personalizzabile" per ogni istanza della classe
+           static = ATTRIBUTES: valore condiviso da tutte le istanze della classe, non è "personalizzabile"
+                    METHODS: il method appartiene alla classe stessa, puoi chiamarlo anche su una cosa che non sia un oggetto
+           final = ATTRIBUTES: non può essere modificato; gli appartiene un valore fisso }
+
+        { void = no return
+          int,double,char, = return those primitive datatypes
+          String, = return those reference datatypes; }
+
+            OVERRIDED METHODS
+        @Override
+        methodName() {sovrascrive un metodo ereditato a cui viene cambiato comportamento per la classe specifica}
+            OVERLOADED METHODS
+        methodName() {methods con lo stesso nome, ma con parametri diversi che di conseguenza farà cose diverse}
     }
 
-    methods() {
-
-        public - private  {
-            "vuoto" = puoi chiamare il method solo su un oggetto della classe stessa
-               -
-            static = puoi chiamare il method anche su una cosa che non sia un oggetto della classe stessa {
-                void = no return
-                final = non può essere modificato; gli appartiene un valore fisso
-
-                int,double,char, = return those primitive datatypes
-                String, = return those NON -primitive datatypes;
-            }
-        }
-    }
 
     statements() {
         if()  {does what is inside, IF parameter is matched}
@@ -81,6 +56,46 @@ public class NotesBasics {
                     SHORT HAND
         += -= *= /= ++ --
     }
+
+        datatypes() {
+        PRIMITIVE
+        boolean TrueOrFalse = true;
+        boolean moreThan1000 = (numbers > 1000);  //this will contain "false" if numbers < 1000, and "true" if numbers > 1000
+        byte numberOrCharacter = 12;
+        short smallNumbers = 253;
+        int numbers = 23641;
+        long longNumbers = 574_520_475_902_475L;  //very important the "L" or "l" at the end
+        double decimal15digits = 0.590257087;
+        float decimal6digits = 0.746F;  //very important the "F" or "f" at the end
+        char letters = 'f' 'd' 'G' '3' '?'
+        REFERENCES
+        Boolean true = true;
+        Integer number = 12;
+        Double decimal = 0.746;
+        Character letter = 'f';
+        String sentence = "sentence";
+        Scanner scanner = new Scanner(System.in);
+        CONVENCTIONS
+        int agePerson = 34; //variabile
+        int EARTH_WEIGHT = 100000; //constants
+        }
+
+        arrays() {
+        SEMPLICI
+        int[] numbers = new int[5];  //creazione di un array di 5 numeri, VUOTO   //dimensione precisata
+        numbers[0] = 1;  //assegnazione di un valore all'array con posizione 0
+        int[] numbers2 = {1, 2, 3, 4, 5};  //array di 5 numeri (precisata), CON CONTENUTO già precisato
+        2D
+        String[][] classe = new String[3][5];  //creazione di un array 2D 3x5, VUOTO
+        classe[0][3] = "Simone";  //assegnazione di un valore all'array con posizione 0,3
+        String[][] classe2 = {
+        {"Simone", "Giorgia", "Ombretta"},
+        {"Andrea", "Nicola", "Luca"} };  //array 2D 2x3, CON CONTENUTO già precisato
+        ARRAY LIST
+        ArrayList<String> names = new ArrayList<String>();  //creazione di un ArrayList, VUOTO
+        names.add("Simone");  //aggiunta di un valore all'ArrayList
+        ArrayList<String> names2 = new ArrayList<String>(Arrays.asList("Simone", "Giorgia", "Ombretta"));  //creazione di un ArrayList, CON CONTENUTO già precisato
+        }
 
      */
 }
